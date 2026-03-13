@@ -6,21 +6,20 @@ install.packages("readxl")
 install.packages("olsrr")
 install.packages("car")
 install.packages("lmtest")
-install.packages("psych")
+
 
 # Load libraries
 library(readxl)
 library(olsrr)
 library(car)
 library(lmtest)
-library(psych)
+
 
 # ------------------------------------------
 # 1. Import data
 # ------------------------------------------
 data <- read_excel("dataset.xlsx")
 summary(data)
-describe(data[, c("ROE","ROA","SP","ENV","FSIZE","LEV")])[,c("mean","sd","min","max")]
 
 # ------------------------------------------
 # 2. Run regression
